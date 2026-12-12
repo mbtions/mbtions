@@ -27,7 +27,7 @@
 - 📚 Currently sharpening **data structures, algorithms and system design** ahead of SDE interviews.
 - 🏆 **GATE 2026 qualified (CS/IT), AIR 5711**.
 - 🎥 I share what I learn on [**YouTube**](https://www.youtube.com/channel/UCXk7e710P2K1AkxbWfny_Pw).
-- 📍 Based in Ghaziabad, Uttar Pradesh, India.
+- 📍 Based in Delhi, India.
  
 > **P.S.** Have a great time! 🌸
  
