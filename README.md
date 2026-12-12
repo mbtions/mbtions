@@ -93,7 +93,7 @@
 - Automated e-batch certificate generation for an Android app with **Apache PDFBox/POI**, cutting manual work for thousands of certificates to minutes. 📄 *Published in IJIAMR (Jan 2022).*
  
 **Tech Lead** · GDSC, SRCASW · *Aug 2021 – Jun 2022*
-- Led a student developer chapter, organized **25+ technical workshops**, hosted a **3-day hackathon (HACK-O-PROTOQUEST)** and maintained the chapter website.
+- Led the student chapter as Tech Lead and assisted in organizing **25+ events**, hosted a **3-day hackathon (HACK-O-PROTOQUEST)** and designed and maintained the chapter website.
  
 **Core Member** · DSC, SRCASW · *Sep 2020 – Jun 2021*
 - Coordinated virtual technical workshops and supported live participant Q&A.
